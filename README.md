@@ -1,4 +1,4 @@
-# Hey, I'm Salvatore 👋
+# Hey, I'm Salva 👋
 
 **Retail manager who builds the tools he actually needs.**
 
