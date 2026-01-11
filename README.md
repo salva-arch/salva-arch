@@ -47,12 +47,6 @@ After 17 years of leadership in retail operations, I started developing my own A
 
 ---
 
-## 📊 GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salva-arch&layout=compact&theme=dark&hide_border=true)
-
----
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Salvatore_Docimo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salvatore-docimo-15bb47200/)
