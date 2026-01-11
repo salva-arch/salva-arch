@@ -13,6 +13,7 @@ After 17 years of leadership in retail operations, I started developing my own A
 | [retail-vacation-planner](https://github.com/salva-arch/retail-vacation-planner) | Vacation planning for retail teams with concurrency control & GDPR compliance | PHP, WordPress | 🟢 Production |
 | [prompt-generator](https://github.com/salva-arch/prompt-generator) | Wizard-guided prompt generation for 14 AI tools | Next.js, React 19, TypeScript | 🟢 Active |
 | [ki-kompass](https://github.com/salva-arch/ki-kompass) | Interactive guide through the AI tool landscape for students | HTML, JS, TailwindCSS | 🟢 Live |
+| [prompt-analyzer](https://github.com/salva-arch/prompt-analyzer) | CLI tool to analyze and grade AI prompts | Python, Rich, Typer | 🟢 Active |
 | [pkm-metaprompts](https://github.com/salva-arch/pkm-metaprompts) | Session management templates for AI workflows & PKM | Markdown | 🟢 Active |
 | [neudenken.io](https://neudenken.io) | Personal portfolio & consulting website | WordPress | 🟢 Live |
 
