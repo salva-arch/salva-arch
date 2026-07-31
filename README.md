@@ -34,7 +34,7 @@ After 20+ years of leadership in retail operations, I started developing my own 
 ## 🎓 Credentials
 
 - 🏆 **TÜV Certified AI Automation Manager**
-- 👥 17 years retail leadership & team management
+- 👥 20+ years retail leadership & team management
 - 🤖 Experience with n8n, Make, custom GPTs, and various LLM integrations
 - 🎯 Proven track record building production tools from scratch
 
