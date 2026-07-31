@@ -2,7 +2,7 @@
 
 **Retail manager who builds the tools he actually needs.**
 
-After 17 years of leadership in retail operations, I started developing my own AI-powered solutions – from team vacation planning to prompt engineering workflows. Currently preparing my transition into **Change Management / Product Owner** roles.
+After 20+ years of leadership in retail operations, I started developing my own AI-powered solutions – from team vacation planning to prompt engineering workflows. Currently preparing my transition into **Change Management / Product Owner** roles.
 
 ---
 
