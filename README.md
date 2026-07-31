@@ -43,7 +43,6 @@ After 20+ years of leadership in retail operations, I started developing my own 
 ## 🎯 Currently
 
 - 🔄 **Career transition** into Change Management / Product Owner roles
-- 🏠 **Side quest:** Coordinating a house renovation with 21 contractors (basically project management IRL)
 - 📚 **Learning:** Agent frameworks, advanced prompt engineering, Next.js
 
 ---
